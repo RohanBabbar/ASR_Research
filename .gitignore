@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+
+# macOS
+.DS_Store
+
+# Data files (Exclude datasets, test audio, raw transcription files)
+*.csv
+*.tsv
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.json
+*.txt
+# Allow specific text files like requirements if they exist later
+!requirements.txt
+!Submission_Answers.md
+!README.md
+!Task Assignment *.pdf
+
+# Specific ignore rules based on project directory
+downloaded_data/
+segments/
+
+# Dictionary/Language rules
+*.aff
+*.dic
+
+# Large compressed files
+*.tar.gz
+*.zip
+*.rar
+
+# Model Checkpoints & ML weights
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+checkpoint-*/
+runs/
+.huggingface/
+hf_cache/
+processed_dataset/
+*.arrow
+*.lock
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
